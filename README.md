@@ -1,6 +1,7 @@
 # E-Commerce Sales Analysis Dashboard
 
 ## Project Overview
+![E-Commerce Sales Dashboard](Sales%20dashboard.PNG)
 This project focuses on analyzing e-commerce sales data and building an interactive dashboard using Power BI.
 
 The objective is to identify sales trends, top-performing countries, customers, and products through data analysis and visualization.
