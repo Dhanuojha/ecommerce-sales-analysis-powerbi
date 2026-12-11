@@ -50,4 +50,3 @@ https://archive.ics.uci.edu/dataset/352/online+retail
 ## Author
 Dhanu Kumar Ojha
 
-Aspiring Data Analyst
